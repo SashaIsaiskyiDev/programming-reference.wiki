@@ -5,6 +5,6 @@
     
 # Monolith
 
-#Service-based
+# Service-based
 
-#Microservices
+# Microservices
