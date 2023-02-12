@@ -1,4 +1,4 @@
-# Table of Contents  
+## Table of Contents  
 [Monolith](#Monolith)  
 [Service-based](#Service-based)  
 [Microservices](#Microservices)
