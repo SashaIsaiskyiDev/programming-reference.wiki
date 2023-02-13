@@ -1,6 +1,12 @@
 # Table of Contents  
 [Headers](#headers)  
 [Emphasis](#emphasis)  
+
+https://habr.com/ru/post/40660/
+
+https://github.com/thangchung/awesome-dotnet-core
+
+https://github.com/d1mnewz/interviews
     
 # Headers
 
