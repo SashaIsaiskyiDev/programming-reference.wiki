@@ -1,7 +1,3 @@
-# Table of Contents  
-[Books](#Books)  
-[Whitepapers](#Whitepapers)  
-   
 # Books
 
 # Whitepapers
