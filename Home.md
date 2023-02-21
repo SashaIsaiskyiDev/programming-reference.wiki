@@ -14,6 +14,7 @@
 1. [.NET foundamentals](https://learn.microsoft.com/en-gb/dotnet/fundamentals/)
 2. [ASP.NET Core documentation](https://learn.microsoft.com/en-us/aspnet/core/introduction-to-aspnet-core?view=aspnetcore-7.0)
 3. [C# documentation](https://learn.microsoft.com/en-us/dotnet/csharp/)
+4. [Azure functions documentation](https://learn.microsoft.com/en-us/azure/azure-functions/)
 
 # Other
 https://habr.com/ru/post/40660/
